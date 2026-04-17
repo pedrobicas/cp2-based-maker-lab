@@ -70,6 +70,7 @@ As medidas abaixo foram registradas pelo grupo durante a atividade:
 A peca escolhida para modelagem foi a **engrenagem**, por ser uma peca importante no mecanismo e representar bem a transmissao de movimento do conjunto.
 
 As capturas e o arquivo-fonte da modelagem estao disponiveis na pasta `modelagem_3d`.
+
 ---
 
 ## Imagens do projeto
